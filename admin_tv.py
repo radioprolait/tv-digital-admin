@@ -332,7 +332,7 @@ mes_default_idx = MESES_LISTA.index(mes_activo_default) if mes_activo_default in
 st.sidebar.title("⚙️ Panel Mar TV")
 abono_general = st.sidebar.number_input(
     "💵 Valor del Abono ($)",
-    min_value=0, value=12000, step=500,
+    min_value=0, value=15000, step=500,
     help="Precio mensual cobrado a cada cliente."
 )
 
